@@ -6,6 +6,18 @@ Propuesto
 ## Contexto
 El sistema de gestión de cobros necesita centralizar la información de la cartera de clientes (deudores), permitir la asignación de estos clientes a diferentes gestores de cobro, y registrar la fecha de la última gestión realizada. El objetivo principal del negocio es que los supervisores y la gerencia puedan ver "a grandes rasgos" (en tiempo real o de forma rápida) qué gestor tiene asignado a qué cliente y cuánto tiempo ha pasado desde la última interacción. El equipo de desarrollo es pequeño (2-3 personas) y el presupuesto inicial es cero.
 
+## Opciones Consideradas
+
+### Opción 1: Microservicios
+Dividir el sistema en servicios independientes (ej. un servicio para la base de clientes, otro para la agenda de los gestores, otro para las llamadas).
+*   **Pros:** Escalabilidad extrema y despliegue independiente.
+*   **Contras:** Demasiada complejidad operativa para un equipo pequeño con presupuesto cero. La comunicación por red entre servicios añadiría latencia y costos innecesarios para consultas simples (como ver cuánto tiempo pasó desde la última llamada).
+
+### Opción 2: Monolito Tradicional (Altamente acoplado)
+Una sola aplicación donde la interfaz de usuario, las consultas a la base de datos y las reglas de negocio están mezcladas en un mismo archivo o estructura.
+*   **Pros:** Rápido de empezar.
+*   **Contras:** Si el día de mañana se necesita integrar un sistema de marcación telefónica (Softphone) o cambiar la base de datos, el código se rompería. No permite hacer pruebas unitarias fácilmente, lo cual es un riesgo al manejar datos financieros.
+
 Se decide implementar la **Opción Monolito Modular**. 
 
 Monolito Modular

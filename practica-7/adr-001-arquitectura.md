@@ -13,11 +13,12 @@ Dividir el sistema en servicios independientes (ej. un servicio para la base de 
 *   **Pros:** Escalabilidad extrema y despliegue independiente.
 *   **Contras:** Demasiada complejidad operativa para un equipo pequeño con presupuesto cero. La comunicación por red entre servicios añadiría latencia y costos innecesarios para consultas simples (como ver cuánto tiempo pasó desde la última llamada).
 
-### Opción 2: Monolito Tradicional (Altamente acoplado)
+### Opción 2: Serverless
 Una sola aplicación donde la interfaz de usuario, las consultas a la base de datos y las reglas de negocio están mezcladas en un mismo archivo o estructura.
 *   **Pros:** Rápido de empezar.
 *   **Contras:** Si el día de mañana se necesita integrar un sistema de marcación telefónica (Softphone) o cambiar la base de datos, el código se rompería. No permite hacer pruebas unitarias fácilmente, lo cual es un riesgo al manejar datos financieros.
 
+Decisión
 Se decide implementar la **Opción Monolito Modular**. 
 
 Monolito Modular

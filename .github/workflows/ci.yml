@@ -1,0 +1,31 @@
+name: CI Practica 8
+on:
+  push:
+    branches: [ main, feature/practica-8 ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    
+    # AQUÍ ESTÁ LA MAGIA: Le decimos que trabaje en la carpeta de la práctica
+    defaults:
+      run:
+        working-directory: ./practica-8 
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+        
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          
+      - name: Install dependencies
+        # Usa 'npm install' porque quizás aún no tengas el package-lock.json
+        run: npm install 
+        
+      - name: Run tests
+        run: npm test

@@ -1,9 +1,8 @@
-<<<<<<< HEAD
+
 # Evidencia Práctica 8
 
-- **URL pública:** 
+- **URL pública:** https://isw2-practicas-practica-8.vercel.app
 - **Pipeline:** Corre los tests unitarios usando Jest en cada push.
 
-=======
-Evidencias
->>>>>>> ed6302092cb5eb441400382f6ee467d407828050
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/0ce0358e-1964-4f58-b605-0dfbd09dfbb3" />
+

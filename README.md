@@ -2,6 +2,7 @@
 
 **Nombre:** [Ricardo Alexander Flores Pineda]
 **Carrera:** [Ingenieria en Informatica]
+LEARN-CAP-0C0DED37
 
 ## Índice de Prácticas
 *   [X] Práctica 1 - Limpieza de código (refactoring)

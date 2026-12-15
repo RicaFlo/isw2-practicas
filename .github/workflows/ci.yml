@@ -19,13 +19,13 @@ jobs:
         with:
           node-version: '24'
 
-      - name: Tests práctica 8 (suma)
+      - name: Tests práctica 8
+        working-directory: ./practica-8
         run: |
-          cd practica-8
           npm install
           npm test
 
-      - name: Tests práctica 4 (si tiene package.json)
+      - name: Tests práctica 4 (si existe)
         run: |
           if [ -f practica-4/package.json ]; then
             cd practica-4
@@ -35,7 +35,7 @@ jobs:
             echo "Sin package.json en practica-4, se omite"
           fi
 
-      - name: Tests práctica 5 (si tiene package.json)
+      - name: Tests práctica 5 (si existe)
         run: |
           if [ -f practica-5/package.json ]; then
             cd practica-5

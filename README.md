@@ -11,8 +11,8 @@ LEARN-CAP-0C0DED37
 *   [X] Práctica 4
 *   [X] Práctica 5
 *   [X] Práctica 6
-*   [ ] Práctica 7
-*   [ ] Práctica 8
-*   [ ] Práctica 9
+*   [X] Práctica 7
+*   [X] Práctica 8
+*   [X] Práctica 9
 
 Token de propiedad: LEARN-CAP-0C0DED37

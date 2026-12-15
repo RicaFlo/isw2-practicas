@@ -1,7 +1,7 @@
 # Evidencia - Práctica 8: Pipeline verde + URL viva
 
 ## 1. Captura del run verde
-
+![Run verde en Actions](captura-run-verde.png)
 
 ## 2. URL viva
 https://RicaFlo.github.io/isw2-practicas/

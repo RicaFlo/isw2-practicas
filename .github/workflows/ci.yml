@@ -1,0 +1,46 @@
+name: CI - Pipeline de Prácticas
+
+on:
+  push:
+    branches: [ main, feature/practica-8 ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout del código
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Tests práctica 8 (suma)
+        run: |
+          cd practica-8
+          npm install
+          npm test
+
+      - name: Tests práctica 4 (si tiene package.json)
+        run: |
+          if [ -f practica-4/package.json ]; then
+            cd practica-4
+            npm install
+            npm test
+          else
+            echo "Sin package.json en practica-4, se omite"
+          fi
+
+      - name: Tests práctica 5 (si tiene package.json)
+        run: |
+          if [ -f practica-5/package.json ]; then
+            cd practica-5
+            npm install
+            npm test
+          else
+            echo "Sin package.json en practica-5, se omite"
+          fi
